@@ -359,6 +359,10 @@ cv:
         summary: Member
         start_date: 2024-04
         end_date: present
+      - name: IEEE
+        summary: Member
+        start_date: 2026-12
+        end_date: present
 
     Projects:
       - name: Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)
