@@ -101,6 +101,10 @@ areas:
       </div>
     </div>
   </a>
+  {% assign other_memberships = cv['Professional Memberships'] | where_exp: 'm', "m.name != cors.name" %}
+  {% for m in other_memberships %}
+    <p class="muted" style="margin-top: 0.75rem">Also a {{ m.summary | downcase }} of {{ m.name }} since {% include cv_date.liquid date=m.start_date %}.</p>
+  {% endfor %}
 </section>
 
 <section class="section">
