@@ -86,25 +86,45 @@ areas:
 </section>
 
 {% assign cors = cv['Professional Memberships'] | where_exp: 'm', "m.name contains 'Canadian Operational Research'" | first %}
+{% assign ieee = cv['Professional Memberships'] | where: 'name', 'IEEE' | first %}
 {% assign cors_talks = cv['Conference Presentations'] | where_exp: 'c', "c.name contains 'Canadian Operational Research'" %}
 {% assign cors_events = cv['Workshops and Seminars'] | where_exp: 'w', "w.name contains 'CORS'" %}
 <section class="section">
-  <a class="feature" href="https://www.cors.ca/">
-    <div class="feature-badge" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
-    <div class="feature-body">
-      <span class="lbl">Proud member since {% include cv_date.liquid date=cors.start_date %}</span>
-      <h2>Canadian Operational Research Society</h2>
-      <p>Canada's national society for Operations Research. I have presented my work at its annual conference every year since {{ cors_talks | map: 'date' | sort | first }}, and I take part in its seminars and special interest groups.</p>
-      <div class="feature-stats">
-        <div><b>{{ cors_talks.size }}</b><span>CORS annual conference talks</span></div>
-        <div><b>{{ cors_events.size }}</b><span>CORS seminars and events</span></div>
+  <div class="section-head">
+    <h2>Professional memberships</h2>
+  </div>
+  <div class="feature-list">
+    <div class="feature">
+      <div class="feature-badge" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
+      <div class="feature-body">
+        <span class="lbl">Proud member since {% include cv_date.liquid date=cors.start_date %}</span>
+        <h2><a href="https://www.cors.ca/">Canadian Operational Research Society</a></h2>
+        <p>Canada's national society for Operations Research. I have presented my work at its annual conference every year since {{ cors_talks | map: 'date' | sort | first }}, and I take part in its seminars and special interest groups.</p>
+        <div class="feature-stats">
+          <div><b>{{ cors_talks.size }}</b><span>CORS annual conference talks</span></div>
+          <div><b>{{ cors_events.size }}</b><span>CORS seminars and events</span></div>
+        </div>
+        <div class="chips" aria-label="Special interest groups">
+          {% assign sigs = cors.special_interest_groups | split: ' | ' %}
+          {% for g in sigs %}<span class="chip">{{ g }}</span>{% endfor %}
+        </div>
       </div>
     </div>
-  </a>
-  {% assign other_memberships = cv['Professional Memberships'] | where_exp: 'm', "m.name != cors.name" %}
-  {% for m in other_memberships %}
-    <p class="muted" style="margin-top: 0.75rem">Also a {{ m.summary | downcase }} of {{ m.name }} since {% include cv_date.liquid date=m.start_date %}.</p>
-  {% endfor %}
+    {% if ieee %}
+    <div class="feature feature-ieee">
+      <div class="feature-badge" aria-hidden="true"><i class="fa-solid fa-microchip"></i></div>
+      <div class="feature-body">
+        <span class="lbl">Member since {% include cv_date.liquid date=ieee.start_date %}</span>
+        <h2><a href="https://www.ieee.org/">IEEE</a></h2>
+        <p>The world's largest technical professional organization, advancing technology for humanity. I am part of the IEEE Malaysia Section.</p>
+        <div class="feature-stats">
+          <div><b>500,000+</b><span>IEEE members worldwide</span></div>
+        </div>
+      </div>
+      <img class="feature-proof" src="{{ '/assets/img/memberships/ieee-certificate-2027.jpg' | relative_url }}" alt="IEEE membership certificate for Sina Abdipoor" loading="lazy" data-zoomable>
+    </div>
+    {% endif %}
+  </div>
 </section>
 
 <section class="section">

@@ -1978,7 +1978,39 @@ ul.checks {
   background: #bf8b2e !important;
 }
 
-/* Featured block (CORS on the Research page) */
+/* Membership cards on the Research page */
+.feature-list {
+  display: grid;
+  gap: 20px;
+}
+
+.feature.feature-ieee {
+  background: linear-gradient(135deg, rgba(0, 98, 155, 0.22), var(--surface) 55%);
+
+  &:hover {
+    border-color: #00629b;
+  }
+
+  .feature-badge {
+    background: #00629b;
+  }
+}
+
+.feature-proof {
+  flex: none;
+  width: 280px;
+  margin-left: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  cursor: zoom-in;
+
+  @media (max-width: 760px) {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+/* Featured block (Research page memberships) */
 .feature {
   display: flex;
   gap: 32px;
@@ -2016,6 +2048,10 @@ ul.checks {
 
   h2 {
     margin: 6px 0 10px;
+
+    a {
+      color: inherit;
+    }
   }
 
   p {
