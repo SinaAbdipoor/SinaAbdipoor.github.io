@@ -2073,7 +2073,14 @@ ul.checks {
   @media (max-width: 760px) {
     flex-direction: column;
     align-items: flex-start;
+    gap: 16px;
     padding: 24px;
+
+    .feature-badge {
+      width: 56px;
+      height: 56px;
+      font-size: 26px;
+    }
   }
 }
 
