@@ -97,7 +97,7 @@ areas:
     <div class="feature">
       <div class="feature-badge" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
       <div class="feature-body">
-        <span class="lbl">Proud member since {% include cv_date.liquid date=cors.start_date %}</span>
+        <span class="lbl">Member since {% include cv_date.liquid date=cors.start_date %}</span>
         <h2><a href="https://www.cors.ca/">Canadian Operational Research Society</a></h2>
         <p>Canada's national society for Operations Research. I have presented my work at its annual conference every year since {{ cors_talks | map: 'date' | sort | first }}, and I take part in its seminars and special interest groups.</p>
         <div class="feature-stats">
