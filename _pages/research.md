@@ -135,7 +135,7 @@ areas:
   {% include selected_papers.liquid %}
   {% assign impact = cv['Research Profile'] | where: 'label', 'Impact' | first %}
   <div class="link-cards">
-    <a class="link-card" href="https://scholar.google.com/citations?user={{ s.scholar_userid }}"><i class="ai ai-google-scholar"></i><span><b>Google Scholar</b>{{ impact.details | split: ' (' | first }}</span></a>
+    <a class="link-card" href="https://scholar.google.com/citations?user={{ s.scholar_userid }}"><i class="ai ai-google-scholar"></i><span><b>Google Scholar</b>{{ impact.details | split: ' on Google Scholar' | first }}</span></a>
     <a class="link-card" href="https://www.researchgate.net/profile/{{ s.research_gate_profile }}"><i class="ai ai-researchgate"></i><span><b>ResearchGate</b>Full texts and projects</span></a>
     <a class="link-card" href="https://orcid.org/{{ s.orcid_id }}"><i class="ai ai-orcid"></i><span><b>ORCID</b>Verified works and reviews</span></a>
   </div>
