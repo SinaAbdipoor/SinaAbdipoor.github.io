@@ -41,7 +41,7 @@ award_photos:
     {% assign shot = page.award_photos[key] %}
     <div class="list-card{% if shot.photo %} has-photo{% endif %}">
       <time>{% include cv_date.liquid date=a.date %}</time>
-      <div><h3><i class="fa-solid fa-trophy"></i> {{ a.name }}</h3><p class="muted">{{ a.summary }}</p>{% if shot.video %}<a class="chip" href="{{ shot.video }}"><i class="fa-solid fa-play"></i> Watch</a>{% endif %}</div>
+      <div><h3 class="award-title"><i class="fa-solid fa-trophy"></i> {{ a.name }}</h3><p class="muted">{{ a.summary }}</p>{% if shot.video %}<a class="chip" href="{{ shot.video }}"><i class="fa-solid fa-play"></i> Watch</a>{% endif %}</div>
       {% if shot.link %}<a class="award-photo" href="{{ shot.link | relative_url }}"><img src="{{ shot.photo | relative_url }}" alt="{{ a.name }}" loading="lazy"></a>
       {% elsif shot.photo %}<img class="award-photo" src="{{ shot.photo | relative_url }}" alt="{{ a.name }}" loading="lazy" data-zoomable>{% endif %}
     </div>
