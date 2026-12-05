@@ -4,7 +4,7 @@ permalink: /students/
 title: Students
 description: Sunway final year projects, Ph.D. and M.Sc. positions, and the students I'm proud of.
 nav: true
-nav_order: 4
+nav_order: 3
 
 # Each student: name, Chinese name (optional), photo (in assets/img/students/, optional), program, years, work, why I recommend them, and links.
 # Text in [square brackets] is a placeholder and shows as such on the page.

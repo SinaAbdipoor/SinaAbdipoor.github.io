@@ -5,7 +5,7 @@ title: News & Awards
 nav_title: News & Awards
 description: Talks, awards, and moments worth sharing.
 nav: true
-nav_order: 5
+nav_order: 4
 
 # Award photos and videos, keyed by "date name" as in the CV. A link opens a news page instead of zooming. A video adds a Watch button.
 award_photos:

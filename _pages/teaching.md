@@ -4,7 +4,7 @@ title: Teaching
 permalink: /teaching/
 description: Courses I teach and have taught, and the students I supervise.
 nav: true
-nav_order: 3
+nav_order: 2
 
 # Course code links that are not in the CV. Course materials for current students are on eLearn and xLearn.
 code_links:
