@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research and engineering projects.
 nav: true
 nav_order: 5
-display_categories: [research, earlier]
+display_categories: [teaching, research, earlier]
 ---
 
 You'll find the code for many of these on my [GitHub](https://github.com/SinaAbdipoor).

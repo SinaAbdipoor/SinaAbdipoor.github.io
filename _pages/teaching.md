@@ -11,6 +11,9 @@ code_links:
   SEG2202: https://github.com/SinaAbdipoor/2603-seg2202
   SSK5603: https://github.com/SinaAbdipoor/MachineLearning_CS229
   SSK3101: https://github.com/SinaAbdipoor/SSK3101_Sem1_2020-2021
+# Learning games built for a course.
+game_links:
+  BAI3184: https://sinaabdipoor.github.io/sunway-pulse-2050/
 ---
 
 {% assign cv = site.data.cv.cv.sections %}
@@ -71,6 +74,7 @@ code_links:
               <p><span class="role">{{ parts[0] }}</span>{% if program != '' %}<span class="muted"> · {{ program }}</span>{% endif %}</p>
               {% assign first_code = code | split: ',' | first %}
               {% if page.code_links[first_code] %}<a class="more" href="{{ page.code_links[first_code] }}"><i class="fa-brands fa-github"></i> Course code</a>{% endif %}
+              {% if page.game_links[first_code] %}<a class="more" href="{{ page.game_links[first_code] }}"><i class="fa-solid fa-gamepad"></i> Play the game</a>{% endif %}
             </article>
           {% endfor %}
         </div>
