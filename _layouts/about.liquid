@@ -49,11 +49,13 @@ layout: default
 {%- comment -%} Numbers, all from the CV and papers.bib {%- endcomment -%}
 {% assign impact = cv['Research Profile'] | where: 'label', 'Impact' | first %}
 {% assign citations = impact.details | split: ' citations' | first %}
+{%- comment -%} Journals only. Conference committee roles in Peer Review have a single date, journals have a start date. {%- endcomment -%}
+{% assign reviewed = cv['Peer Review'] | where_exp: 'r', 'r.start_date' %}
 <div class="stats">
   <div class="stat"><div class="n">{% bibliography_count %}</div><div class="l">Publications</div></div>
   <div class="stat"><div class="n">{{ citations }}</div><div class="l">Citations</div></div>
   <div class="stat"><div class="n">{% include teaching_since.liquid %}</div><div class="l">Teaching since</div></div>
-  <div class="stat"><div class="n">{{ cv['Peer Review'].size }}</div><div class="l">Journals reviewed for</div></div>
+  <div class="stat"><div class="n">{{ reviewed.size }}</div><div class="l">Journals reviewed for</div></div>
 </div>
 
 <section class="block about-me">
@@ -70,7 +72,7 @@ layout: default
       {%- assign role = job.position | split: ', ' -%}
       {%- assign first = role[0] | slice: 0 | downcase -%}
       {%- capture journals -%}
-        {%- assign recent = cv['Peer Review'] | reverse | slice: 0, 3 -%}
+        {%- assign recent = reviewed | reverse | slice: 0, 3 -%}
         {%- for r in recent -%}
           {%- assign name = r.name | markdownify | strip_html | strip | split: ', Elsevier' | first -%}
           {%- if forloop.last and forloop.length > 1 %}and {% endif -%}{{ name }}{%- unless forloop.last -%}{% if forloop.length > 2 %}, {% else %} {% endif %}{%- endunless -%}
