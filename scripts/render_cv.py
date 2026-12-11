@@ -46,6 +46,7 @@ def publication(entry):
         "authors": [f"**{a}**" if a == ME else a for a in authors],
         "journal": fields.get("journal") or fields["booktitle"],
         "date": f"{fields['year']}-{fields['month']:02d}" if "month" in fields else int(fields["year"]),
+        "type": entry.entry_type,
     }
     # RenderCV shows one link per entry, so prefer the DOI.
     if "doi" in fields:
@@ -77,11 +78,11 @@ def publications():
 def cv_entry(entry):
     if not isinstance(entry, dict):
         return entry
-    return {key: value for key, value in entry.items() if not key.startswith("resume_")}
+    return {key: value for key, value in entry.items() if not key.startswith("resume_") and key != "type"}
 
 
 def resume_entry(entry):
-    entry = {key: value for key, value in entry.items() if key not in ("highlights", "resume_rank")}
+    entry = {key: value for key, value in entry.items() if key not in ("highlights", "resume_rank", "type")}
     for key in [k for k in entry if k.startswith("resume_")]:
         entry[key.removeprefix("resume_")] = entry.pop(key)
     return entry
@@ -128,7 +129,14 @@ def main():
     resume = cv.pop("resume")
     sections = cv["cv"]["sections"]
     sections["Publications"] = publications()
-    cv["cv"]["sections"] = {name: [cv_entry(e) for e in entries] for name, entries in sections.items()}
+    cv["cv"]["sections"] = {}
+    for name, entries in sections.items():
+        if name == "Publications":
+            # The CV lists journal articles and conference papers separately.
+            cv["cv"]["sections"]["Journal Articles"] = [cv_entry(e) for e in entries if e["type"] == "article"]
+            cv["cv"]["sections"]["Conference Papers"] = [cv_entry(e) for e in entries if e["type"] != "article"]
+        else:
+            cv["cv"]["sections"][name] = [cv_entry(e) for e in entries]
     render(cv, out / "cv.yaml", extra_args)
 
     cv["cv"]["headline"] = resume["headline"]

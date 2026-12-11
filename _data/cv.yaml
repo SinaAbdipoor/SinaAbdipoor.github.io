@@ -3,7 +3,7 @@
 # There, any `resume_` field replaces the field of the same name (for example `resume_summary` replaces `summary`).
 # Highlights are left out unless the entry has `resume_highlights`.
 # The `resume` block at the end gives the resume its own headline, summary, social networks, and templates.
-# The Publications section is filled from papers.bib when the PDFs are built.
+# The Publications section is filled from papers.bib when the PDFs are built, split into Journal Articles and Conference Papers in the CV.
 # Section names are in Title Case. The website reads some of them by name.
 cv:
   name: Sina Abdipoor (思纳), Ph.D.
@@ -24,7 +24,7 @@ cv:
       username: 0000-0001-8411-5451
   sections:
     Summary:
-      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 17 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. In 2025, I founded ScholORs, an independent optimization research group with collaborators in China and the United Kingdom.
+      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 17 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. In 2025, I founded ScholORs, an independent optimization research group with collaborators in China and the United Kingdom. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
       - I am a Lecturer in the Department of Data Science and Artificial Intelligence at Sunway University, Malaysia, where I serve as Subject Lead for Algorithms for Optimization and contribute to the Master in Artificial Intelligence curriculum. I hold a Ph.D. in Computer Science from Universiti Putra Malaysia and an M.Sc. in Artificial Intelligence. I have taught since 2014, and from 2020 to 2025 I worked as an independent Operations Research consultant, deploying optimization models for real-world scheduling and resource allocation.
 
     Research Profile:
@@ -163,6 +163,15 @@ cv:
 
     Publications: []
 
+    Research Grants:
+      - name: "MonashRISE: MUM ECAN Research Colloquium Seed Funding 2026, Co-Investigator"
+        summary: "Intelli-Urban Resilience: An AI-IoT and Early Flood Detection and Alert Proof-of-Concept for Localised Urban Flood Mitigation in the Puchong-Subang Jaya Corridor. Monash University Malaysia, RM18,000. Principal Investigator: Dr. Lillian Wang."
+        start_date: 2027-01
+        end_date: 2028-12
+      - name: Special Graduate Research Allowance (SGRA)
+        summary: Universiti Putra Malaysia, Fundamental Research Grant Scheme FRGS/1/2020/ICT02/UPM/02/5, supporting my Ph.D. research
+        date: 2021-06
+
     Awards:
       - name: Best Paper Award
         summary: 19th International Conference on Advanced Computer Theory and Engineering (ICACTE)
@@ -182,9 +191,6 @@ cv:
       - name: Special Jury Award, Postgraduate Colloquium
         summary: Universiti Putra Malaysia
         date: 2023-10
-      - name: Special Graduate Research Allowance (SGRA)
-        summary: Universiti Putra Malaysia, grant FRGS/1/2020/ICT02/UPM/02/5
-        date: 2021-06
       - name: Rank 18, National University Entrance Exam (Konkoor), Private Universities, Computer Engineering
         summary: National Organization for Educational Testing (Sanjesh)
         date: 2016-05
@@ -367,6 +373,9 @@ cv:
         end_date: present
 
     Projects:
+      - name: "[Sunway Pulse 2050](https://sinaabdipoor.github.io/sunway-pulse-2050/)"
+        date: 2026
+        summary: A browser game for Algorithms for Optimization (BAI3184) at Sunway University. Students tune a genetic algorithm that designs shuttle bus lines, watch selection, crossover, and mutation step by step in the Genome Lab, and complete five missions. Open source under the MIT license.
       - name: Integrated Healthcare Timetabling Competition 2024 (IHTC 2024)
         date: 2026
         tags: resume

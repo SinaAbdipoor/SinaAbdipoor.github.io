@@ -142,6 +142,21 @@ areas:
 </section>
 
 <section class="section">
+  <h2>Research grants</h2>
+  <div class="course-grid">
+    {% for g in cv['Research Grants'] %}
+      <article class="course">
+        <div class="course-top">
+          <time>{% if g.start_date %}{% include cv_date.liquid date=g.start_date %} to {% include cv_date.liquid date=g.end_date %}{% else %}{% include cv_date.liquid date=g.date %}{% endif %}</time>
+        </div>
+        <h3>{{ g.name }}</h3>
+        <p class="muted">{{ g.summary }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
   <div class="section-head">
     <h2>Service to the field</h2>
     <a class="more" href="https://orcid.org/{{ s.orcid_id }}">Verified reviews on ORCID <span aria-hidden="true">→</span></a>
