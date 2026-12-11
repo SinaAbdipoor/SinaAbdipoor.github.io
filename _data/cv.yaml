@@ -24,7 +24,7 @@ cv:
       username: 0000-0001-8411-5451
   sections:
     Summary:
-      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 17 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. In 2025, I founded ScholORs, an independent optimization research group with collaborators in China and the United Kingdom. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
+      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 18 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. In 2025, I founded ScholORs, an independent optimization research group with collaborators in China and the United Kingdom. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
       - I am a Lecturer in the Department of Data Science and Artificial Intelligence at Sunway University, Malaysia, where I serve as Subject Lead for Algorithms for Optimization and contribute to the Master in Artificial Intelligence curriculum. I hold a Ph.D. in Computer Science from Universiti Putra Malaysia and an M.Sc. in Artificial Intelligence. I have taught since 2014, and from 2020 to 2025 I worked as an independent Operations Research consultant, deploying optimization models for real-world scheduling and resource allocation.
 
     Research Profile:
@@ -82,11 +82,11 @@ cv:
         end_date: present
         tags: resume
         resume_highlights:
-          - Published 10 papers in 2026 with students and colleagues, on metaheuristics, scheduling, and machine learning.
+          - Published 11 papers in 2026 with students and colleagues, on metaheuristics, scheduling, and machine learning.
           - Teach optimization, applied machine learning, and software engineering, and help design the Master in Artificial Intelligence curriculum.
           - Supervise 2 Master's students and more than 20 undergraduate final year projects.
         highlights:
-          - Conduct research on metaheuristics and hybrid optimization for real-world timetabling. Published 10 papers in 2026 with students and colleagues, on both optimization and machine learning.
+          - Conduct research on metaheuristics and hybrid optimization for real-world timetabling. Published 11 papers in 2026 with students and colleagues, on both optimization and machine learning.
           - Serve as Subject Lead for Algorithms for Optimization, and teach postgraduate and undergraduate courses in machine learning, software engineering, project management, and data science capstone projects.
           - Apply AI governance in teaching by redesigning assessments with clear levels of permitted AI use, from AI-free work to open AI exploration.
           - Supervise 2 Master's students and more than 20 undergraduate final year projects.
@@ -554,7 +554,7 @@ resume:
     Highlights:
       - bullet: "**5 years of Operations Research consulting**, building scheduling, timetabling, and resource management models for organizations"
       - bullet: "**3rd globally in the Luna Tomato Advertising challenge** of the European Space Agency's Space Optimisation Competition (SpOC 4, GECCO 2026)"
-      - bullet: "**17 publications and 161 citations**, with 2 Best Paper Awards (CSPA 2024, ICACTE 2026)"
+      - bullet: "**18 publications and 161 citations**, with 2 Best Paper Awards (CSPA 2024, ICACTE 2026)"
       - bullet: "**Ph.D. in Computer Science with a 4.0/4.0 CGPA**, on optimization for real-world university timetabling"
       - bullet: "**12 years of teaching and mentoring**, from undergraduate courses to Master's supervision"
   # Overrides for the design below.
