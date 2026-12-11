@@ -216,6 +216,32 @@
         k.stroke();
       });
     },
+    route(k, w, h) {
+      // Two shuttle bus lines that share a stop, drawn like a transit map.
+      const lines = [
+        [ACCENT, [[0.12, 0.72], [0.3, 0.72], [0.42, 0.5], [0.62, 0.5], [0.75, 0.28], [0.9, 0.28]]],
+        [GOLD, [[0.2, 0.22], [0.32, 0.36], [0.42, 0.5], [0.55, 0.66], [0.72, 0.66], [0.85, 0.8]]],
+      ];
+      k.lineWidth = 3;
+      k.lineJoin = "round";
+      for (const [color, stops] of lines) {
+        k.strokeStyle = color;
+        k.beginPath();
+        stops.forEach(([a, b], i) => (i ? k.lineTo(a * w, b * h) : k.moveTo(a * w, b * h)));
+        k.stroke();
+      }
+      k.lineWidth = 2;
+      for (const [color, stops] of lines) {
+        for (const [a, b] of stops) {
+          k.fillStyle = "#0b1422";
+          k.strokeStyle = color;
+          k.beginPath();
+          k.arc(a * w, b * h, 4, 0, 7);
+          k.fill();
+          k.stroke();
+        }
+      }
+    },
     nodes(k, w, h) {
       const pts = [[0.2, 0.3], [0.5, 0.2], [0.8, 0.35], [0.3, 0.7], [0.65, 0.75], [0.5, 0.48]];
       k.beginPath();

@@ -5,6 +5,6 @@ description: A browser game for learning how a genetic algorithm works
 importance: 0
 category: teaching
 label: Teaching game
-cover: nodes
+cover: route
 redirect: https://sinaabdipoor.github.io/sunway-pulse-2050/
 ---
