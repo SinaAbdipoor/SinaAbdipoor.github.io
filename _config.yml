@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Sina
 middle_name:
 last_name: Abdipoor
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: >- # folded, no trailing newline
   AI Engineer, Researcher, and Educator specializing in Operations Research, Optimization, and Machine Learning.
 footer_text:
 keywords: operations research, optimization, metaheuristics, game theory, multi-agent systems, timetabling # add your own keywords or leave empty
@@ -106,7 +106,7 @@ max_width: 1120px
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
-serve_schema_org: true # Include Schema.org in the HTML head
+serve_schema_org: false # al-folio's generic schema is off, _layouts/about.liquid adds a Person schema instead
 og_image: /assets/img/headshot.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------

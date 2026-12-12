@@ -90,3 +90,24 @@ layout: default
     </div>
   </div>
 </section>
+
+{%- comment -%} Person schema so search engines can link Sina's name to this site and his profiles. Replaces al-folio's generic WebSite schema (serve_schema_org is off). {%- endcomment -%}
+{%- assign s = site.data.socials -%}
+{%- capture same_as -%}https://www.linkedin.com/in/{{ s.linkedin_username }}|https://github.com/{{ s.github_username }}|https://scholar.google.com/citations?user={{ s.scholar_userid }}|https://orcid.org/{{ s.orcid_id }}|https://www.researchgate.net/profile/{{ s.research_gate_profile }}|https://www.scopus.com/authid/detail.uri?authorId={{ s.scopus_id }}|{{ s.work_url }}{%- endcapture -%}
+{%- assign alumni = cv.Education | where_exp: 'e', 'e.degree' | map: 'institution' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.first_name | append: ' ' | append: site.last_name | jsonify }},
+  "alternateName": {{ h.chinese_name | jsonify }},
+  "url": {{ site.url | append: '/' | jsonify }},
+  "image": {{ '/assets/img/headshot.jpg' | absolute_url | jsonify }},
+  "email": {{ 'mailto:' | append: s.email | jsonify }},
+  "jobTitle": {{ job.position | split: ', ' | first | jsonify }},
+  "worksFor": {"@type": "CollegeOrUniversity", "name": {{ job.company | jsonify }}},
+  "alumniOf": [{% for a in alumni %}{"@type": "CollegeOrUniversity", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "knowsAbout": {{ site.keywords | split: ', ' | jsonify }},
+  "sameAs": {{ same_as | split: '|' | jsonify }}
+}
+</script>
