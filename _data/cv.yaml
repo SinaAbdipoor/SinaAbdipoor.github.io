@@ -4,6 +4,7 @@
 # Highlights are left out unless the entry has `resume_highlights`.
 # The `resume` block at the end gives the resume its own headline, summary, social networks, and templates.
 # The Publications section is filled from papers.bib when the PDFs are built, split into Journal Articles and Conference Papers in the CV.
+# Research Grants: the CV joins `role`, `project`, `funder`, `amount`, and `lead` into one entry, and the Research page shows them as a card.
 # Section names are in Title Case. The website reads some of them by name.
 cv:
   name: Sina Abdipoor (思纳), Ph.D.
@@ -164,8 +165,12 @@ cv:
     Publications: []
 
     Research Grants:
-      - name: "MonashRISE: MUM ECAN Research Colloquium Seed Funding 2026, Co-Investigator"
-        summary: "Intelli-Urban Resilience: An AI-IoT and Early Flood Detection and Alert Proof-of-Concept for Localised Urban Flood Mitigation in the Puchong-Subang Jaya Corridor. Monash University Malaysia, RM18,000. Principal Investigator: Dr. Lillian Wang."
+      - name: "MonashRISE: MUM ECAN Research Colloquium Seed Funding 2026"
+        role: Co-Investigator
+        project: "Intelli-Urban Resilience: An AI-IoT and Early Flood Detection and Alert Proof-of-Concept for Localised Urban Flood Mitigation in the Puchong-Subang Jaya Corridor"
+        funder: Monash University Malaysia
+        amount: RM18,000
+        lead: "Principal Investigator: Dr. Lillian Wang"
         start_date: 2027-01
         end_date: 2028-12
       - name: Special Graduate Research Allowance (SGRA)

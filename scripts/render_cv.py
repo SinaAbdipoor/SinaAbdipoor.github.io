@@ -75,6 +75,18 @@ def publications():
     return sorted(items, key=lambda item: str(item["date"]), reverse=True)
 
 
+def grant(entry):
+    """Writes a grant's fields as the CV shows them: "Scheme, Role" and "Project. Funder, amount. Lead."
+    The website shows the same fields as a card."""
+    entry = dict(entry)
+    if "role" in entry:
+        entry["name"] += ", " + entry.pop("role")
+    funder = ", ".join(entry.pop(k) for k in ("funder", "amount") if k in entry)
+    parts = [entry.pop("project", None), funder, entry.pop("lead", None), entry.get("summary")]
+    entry["summary"] = ". ".join(p for p in parts if p).removesuffix(".") + "."
+    return entry
+
+
 def cv_entry(entry):
     if not isinstance(entry, dict):
         return entry
@@ -135,6 +147,8 @@ def main():
             # The CV lists journal articles and conference papers separately.
             cv["cv"]["sections"]["Journal Articles"] = [cv_entry(e) for e in entries if e["type"] == "article"]
             cv["cv"]["sections"]["Conference Papers"] = [cv_entry(e) for e in entries if e["type"] != "article"]
+        elif name == "Research Grants":
+            cv["cv"]["sections"][name] = [cv_entry(grant(e)) for e in entries]
         else:
             cv["cv"]["sections"][name] = [cv_entry(e) for e in entries]
     render(cv, out / "cv.yaml", extra_args)

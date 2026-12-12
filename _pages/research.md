@@ -143,14 +143,28 @@ areas:
 
 <section class="section">
   <h2>Research grants</h2>
-  <div class="course-grid">
+  <div class="course-grid grants">
     {% for g in cv['Research Grants'] %}
       <article class="course">
         <div class="course-top">
+          {% if g.role %}<span class="code">{{ g.role }}</span>{% endif %}
           <time>{% if g.start_date %}{% include cv_date.liquid date=g.start_date %} to {% include cv_date.liquid date=g.end_date %}{% else %}{% include cv_date.liquid date=g.date %}{% endif %}</time>
         </div>
-        <h3>{{ g.name }}</h3>
-        <p class="muted">{{ g.summary }}</p>
+        {% if g.project %}
+          {%- comment -%} Lead with the project's short name, the part before the colon. {%- endcomment -%}
+          {% assign title = g.project | split: ': ' %}
+          <h3>{{ title.first }}</h3>
+          <p class="muted">{{ title | shift | join: ': ' }}</p>
+          <div class="chips">
+            {% if g.amount %}<span class="chip">{{ g.amount }}</span>{% endif %}
+            {% if g.funder %}<span class="chip">{{ g.funder }}</span>{% endif %}
+            {% if g.lead %}<span class="chip">{{ g.lead }}</span>{% endif %}
+          </div>
+          <p class="scheme">{{ g.name }}</p>
+        {% else %}
+          <h3>{{ g.name }}</h3>
+          <p class="muted">{{ g.summary }}</p>
+        {% endif %}
       </article>
     {% endfor %}
   </div>

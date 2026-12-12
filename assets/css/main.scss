@@ -2373,3 +2373,18 @@ ul.checks {
     color: var(--muted);
   }
 }
+
+/* Research: grant cards fill the row instead of leaving empty columns */
+.course-grid.grants {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  .chips {
+    margin-top: 10px;
+  }
+
+  .scheme {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+}
