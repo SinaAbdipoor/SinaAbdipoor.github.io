@@ -32,7 +32,7 @@ game_links:
   <div class="philosophy">
     <article class="tile">
       <h3><i class="fa-solid fa-chalkboard-user"></i> How I teach</h3>
-      <p>A while ago, I noticed that relying too much on AI had made some of my own technical skills rusty. That changed how I teach. In class, I go fully traditional with a whiteboard and markers, and we figure things out together step by step. After class, I put AI to work, building LMS games, interactive materials, and slides that help my students learn more. I have tested many approaches, and this mix makes the best use of our time.</p>
+      <p>A while ago, I noticed that relying too much on AI had made some of my own technical skills rusty. That changed how I teach. In class, I go fully traditional with a whiteboard and markers, and we figure things out together step by step. After class, I put AI to work, building LMS <a href="{{ page.game_links.BAI3184 }}">games</a>, interactive materials, and slides that help my students learn more. I have tested many approaches, and this mix makes the best use of our time.</p>
     </article>
     <article class="tile">
       <h3><i class="fa-solid fa-pen"></i> How my students learn</h3>
