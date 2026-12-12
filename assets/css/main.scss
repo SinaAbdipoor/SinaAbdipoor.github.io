@@ -1053,6 +1053,23 @@ body.fixed-top-nav {
     color: var(--muted);
   }
 
+  /* BibTeX block under a paper: wrap long lines and use the site's colors */
+  .bibtex pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: left;
+    font-size: 12px;
+
+    code span {
+      color: var(--muted);
+    }
+
+    .nc,
+    .na {
+      color: var(--accent);
+    }
+  }
+
   .links {
     margin-top: 10px;
 
