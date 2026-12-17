@@ -14,6 +14,33 @@ code_links:
 # Learning games built for a course.
 game_links:
   BAI3184: https://sinaabdipoor.github.io/sunway-pulse-2050/
+# Student apps from the "Optimize Anything" challenge (BAI3184, Dec 2026). Product names only, no student names.
+# Screenshots live in assets/img/showcase/ so cards keep working if a student app goes offline.
+showcase:
+  - name: SportSmart
+    img: sportsmart.jpg
+    url: https://fan-wen-nee.github.io/SportSmart/
+    summary: Picks the best 3 sports for your week within RM75.
+    method: Hill climbing
+    sdg: 8
+  - name: Chop Chop!
+    img: chop-chop.jpg
+    url: https://lianyyh06.github.io/chop-chop/
+    summary: Race a genetic algorithm to cook dinner the fastest.
+    method: Genetic algorithm
+    sdg: 3
+  - name: Dont Get Fired
+    img: dont-get-fired.jpg
+    url: https://mewhacks.github.io/dont-get-fired/
+    summary: Survive 3 days at a new job, then let ant colony optimization plan a better week.
+    method: Ant colony optimization
+    sdg: 8
+  - name: Rail of a Time
+    img: rail-of-a-time.jpg
+    url: https://soapcer.github.io/Rail-of-a-Time/
+    summary: Build a railway head to head against an AI.
+    method: Simulated annealing
+    sdg: 11
 ---
 
 {% assign cv = site.data.cv.cv.sections %}
@@ -42,6 +69,23 @@ game_links:
       <h3><i class="fa-solid fa-scale-balanced"></i> How I assess</h3>
       <p>I assess the same way I teach, because what I care about most is critical thinking. Most of the grade comes from pen and paper assignments and quizzes that test real understanding. The rest rewards the best ideas and most creative solutions built with AI. This way, my students stay fluent with AI, and they stand apart from those who follow it blindly.</p>
     </article>
+  </div>
+</section>
+
+<section class="section" id="showcase">
+  <h2>Student showcase</h2>
+  <p class="lead-text"><em>Optimize Anything, BAI3184, Dec 2026.</em> Teams of three had one week to pick a real problem, solve it with a method from the course, and use AI to turn it into a live app.</p>
+  <div class="news-grid">
+    {% for app in page.showcase %}
+      <a class="news-card" href="{{ app.url }}">
+        <div class="ph"><img src="{{ '/assets/img/showcase/' | append: app.img | relative_url }}" alt="{{ app.name }} app" loading="lazy"></div>
+        <div class="body">
+          <time>{{ app.method }} · SDG {{ app.sdg }}</time>
+          <h4>{{ app.name }}</h4>
+          <p class="muted">{{ app.summary }}</p>
+        </div>
+      </a>
+    {% endfor %}
   </div>
 </section>
 
