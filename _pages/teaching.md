@@ -83,6 +83,7 @@ showcase:
           <time>{{ app.method }}&nbsp;· SDG&nbsp;{{ app.sdg }}</time>
           <h4>{{ app.name }}</h4>
           <p class="muted">{{ app.summary }}</p>
+          <span class="more"><i class="fa-solid fa-arrow-up-right-from-square"></i> Try the app</span>
         </div>
       </a>
     {% endfor %}

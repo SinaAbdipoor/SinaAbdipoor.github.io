@@ -911,6 +911,21 @@ body.fixed-top-nav {
   }
 }
 
+/* Student showcase: the "Try the app" cue sits at the bottom of every card */
+#showcase .news-card .body {
+  flex: 1;
+
+  .more {
+    margin-top: auto;
+    padding-top: 4px;
+    font-size: 13px;
+  }
+}
+
+.news-card:hover .more {
+  color: var(--accent);
+}
+
 /* The newest news item: photo left, text right */
 .news-card.featured {
   display: grid;
