@@ -80,7 +80,7 @@ showcase:
       <a class="news-card" href="{{ app.url }}">
         <div class="ph"><img src="{{ '/assets/img/showcase/' | append: app.img | relative_url }}" alt="{{ app.name }} app" loading="lazy"></div>
         <div class="body">
-          <time>{{ app.method }} · SDG {{ app.sdg }}</time>
+          <time>{{ app.method }}&nbsp;· SDG&nbsp;{{ app.sdg }}</time>
           <h4>{{ app.name }}</h4>
           <p class="muted">{{ app.summary }}</p>
         </div>
