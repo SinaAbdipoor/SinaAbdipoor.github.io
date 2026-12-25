@@ -2001,7 +2001,7 @@ ul.checks {
 /* SDG tiles in the official UN colors */
 .rmap-node.sdg {
   flex: 1;
-  color: #fff;
+  color: var(--accent-ink);
   border: 0;
   font-weight: 500;
 
