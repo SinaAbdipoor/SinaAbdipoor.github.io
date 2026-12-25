@@ -35,7 +35,7 @@ html[data-theme="dark"] {
   --ink: #e8eef7;
   --ink-2: #c5d1e0;
   --muted: #8fa2bb;
-  --faint: #5a6d86;
+  --faint: #778ba5;
   --line: #1c2b42;
   --line-2: #2b4566;
   --accent: #5aa2ff;
@@ -1511,6 +1511,10 @@ ul.plain {
     list-style: none;
     padding: 0;
     margin: 0 0 14px;
+  }
+
+  .chip {
+    margin: 0;
   }
 
   .chip b {
