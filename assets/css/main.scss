@@ -911,6 +911,24 @@ body.fixed-top-nav {
   }
 }
 
+/* Student showcase: gold tag on the poll winner's screenshot */
+#showcase .ph {
+  position: relative;
+}
+
+.badge-win {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--accent-ink);
+  font: 600 10px var(--mono);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 /* Student showcase: the "Try the app" cue sits at the bottom of every card */
 #showcase .news-card .body {
   flex: 1;

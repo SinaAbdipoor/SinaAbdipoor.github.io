@@ -35,6 +35,7 @@ showcase:
     summary: Survive 3 days at a new job, then let ant colony optimization plan a better week.
     method: Ant colony optimization
     sdg: 8
+    badge: Coolest Optimizer # won the public LinkedIn poll, Dec 2026
   - name: Rail of a Time
     img: rail-of-a-time.jpg
     url: https://soapcer.github.io/Rail-of-a-Time/
@@ -78,7 +79,7 @@ showcase:
   <div class="news-grid">
     {% for app in page.showcase %}
       <a class="news-card" href="{{ app.url }}">
-        <div class="ph"><img src="{{ '/assets/img/showcase/' | append: app.img | relative_url }}" alt="{{ app.name }} app" loading="lazy"></div>
+        <div class="ph"><img src="{{ '/assets/img/showcase/' | append: app.img | relative_url }}" alt="{{ app.name }} app" loading="lazy">{% if app.badge %}<span class="badge-win"><i class="fa-solid fa-trophy"></i> {{ app.badge }}</span>{% endif %}</div>
         <div class="body">
           <time>{{ app.method }}&nbsp;· SDG&nbsp;{{ app.sdg }}</time>
           <h4>{{ app.name }}</h4>
