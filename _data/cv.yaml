@@ -91,6 +91,7 @@ cv:
         highlights:
           - Conduct research on metaheuristics and hybrid optimization for real-world timetabling. Published 11 papers in 2026 with students and colleagues, on both optimization and machine learning.
           - Serve as Subject Lead for Algorithms for Optimization, and teach postgraduate and undergraduate courses in machine learning, software engineering, project management, and data science capstone projects.
+          - Designed Swarm Intelligence and Evolutionary Computation (MAI5084) for the Master in Artificial Intelligence, and currently revising Algorithms for Optimization (BAI3184), using outcome-based education to prepare both for program accreditation.
           - Apply AI governance in teaching by redesigning assessments with clear levels of permitted AI use, from AI-free work to open AI exploration.
           - Supervise 2 Master's students and more than 20 undergraduate final year projects.
       - company: Universiti Putra Malaysia
@@ -332,7 +333,7 @@ cv:
         start_date: 2026
         end_date: present
         highlights:
-          - Help develop the curriculum and design new courses, such as Swarm Intelligence and Evolutionary Computation (MAI5084).
+          - Help develop the curriculum and design new courses.
       - company: Sunway University
         position: Member, Student Engagement & Experience Committee
         start_date: 2026
