@@ -47,8 +47,8 @@ cv:
         start_date: 2020
         end_date: 2026
         tags: resume
-        summary: "Thesis: Optimality and Generality of Metaheuristics in University Course Timetabling"
-        resume_summary: "Thesis: Optimality and Generality of Metaheuristics in University Course Timetabling. CGPA: 4.0/4.0"
+        summary: "Thesis: Optimality and Generality of Hybrid Metaheuristics in University Course Timetabling"
+        resume_summary: "Thesis: Optimality and Generality of Hybrid Metaheuristics in University Course Timetabling. CGPA: 4.0/4.0"
         highlights:
           - "CGPA: 4.0/4.0"
           - Proposed a hybrid metaheuristic for University Course Timetabling with Student Sectioning (UCTSSP), tested on the International Timetabling Competition 2019 benchmark.
