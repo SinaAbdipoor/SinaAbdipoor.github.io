@@ -25,10 +25,12 @@ cv:
       username: 0000-0001-8411-5451
   sections:
     Summary:
-      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 19 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
+      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work focuses on scheduling and timetabling, using metaheuristics, hybrid algorithms, evolutionary computation, and learning-guided search. I have 19 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
       - I am a Lecturer in the Department of Data Science and Artificial Intelligence at Sunway University, Malaysia, where I serve as Subject Lead for Algorithms for Optimization and contribute to the Master in Artificial Intelligence curriculum. I hold a Ph.D. in Computer Science from Universiti Putra Malaysia and an M.Sc. in Artificial Intelligence. I have taught since 2014, and from 2020 to 2025 I worked as an independent Operations Research consultant, deploying optimization models for real-world scheduling and resource allocation.
 
     Research Profile:
+      - label: Focus
+        details: Scheduling and Timetabling, especially university course timetabling
       - label: Research
         details: Operations Research, Optimization, Metaheuristics, Game Theory, Multi-Agent Systems
       - label: Teaching
