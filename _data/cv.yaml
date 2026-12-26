@@ -25,7 +25,7 @@ cv:
       username: 0000-0001-8411-5451
   sections:
     Summary:
-      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 19 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. In 2025, I founded ScholORs, an independent optimization research group with collaborators in China and the United Kingdom. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
+      - I am an artificial intelligence and operations research scholar who develops optimization and AI methods for complex, real-world decision problems in education, healthcare, logistics, and computing. My work spans metaheuristics and hybrid algorithms, evolutionary computation, learning-guided search, and multi-agent and game-theoretic models. I have 19 peer-reviewed publications in venues including IEEE Access, Intelligent Systems with Applications, GECCO, and PATAT, two Best Paper Awards, and a third-place global ranking in a European Space Agency optimization challenge at GECCO 2026. I am also a Co-Investigator on a 2027 to 2028 MonashRISE seed grant for AI-IoT early flood detection and alert.
       - I am a Lecturer in the Department of Data Science and Artificial Intelligence at Sunway University, Malaysia, where I serve as Subject Lead for Algorithms for Optimization and contribute to the Master in Artificial Intelligence curriculum. I hold a Ph.D. in Computer Science from Universiti Putra Malaysia and an M.Sc. in Artificial Intelligence. I have taught since 2014, and from 2020 to 2025 I worked as an independent Operations Research consultant, deploying optimization models for real-world scheduling and resource allocation.
 
     Research Profile:
@@ -91,17 +91,6 @@ cv:
           - Serve as Subject Lead for Algorithms for Optimization, and teach postgraduate and undergraduate courses in machine learning, software engineering, project management, and data science capstone projects.
           - Apply AI governance in teaching by redesigning assessments with clear levels of permitted AI use, from AI-free work to open AI exploration.
           - Supervise 2 Master's students and more than 20 undergraduate final year projects.
-      - company: ScholORs (independent research group)
-        position: Founder and Lead
-        start_date: 2025
-        end_date: present
-        tags: resume
-        resume_highlights:
-          - Lead an independent optimization research group with collaborators at Hefei University, China, publishing joint papers at GECCO 2026 and PATAT 2026.
-        highlights:
-          - Founded ScholORs during my Ph.D. to bring together researchers working on optimization for real-world scheduling and timetabling.
-          - Collaborate with researchers at Hefei University, China, resulting in joint papers at GECCO 2026 and PATAT 2026, and sometimes work with the optimization group at Lancaster University.
-          - Lead an ongoing project on the Integrated Healthcare Timetabling Competition 2024 (IHTC 2024).
       - company: Universiti Putra Malaysia
         position: Graduate Researcher & Tutor
         start_date: 2020-09
@@ -356,6 +345,16 @@ cv:
         end_date: present
         highlights:
           - Mentor first-year undergraduates, helping them settle in, feel they belong, and stay on track.
+      - company: ScholORs (informal research group)
+        position: Founder
+        start_date: 2025
+        end_date: present
+        tags: resume
+        resume_highlights:
+          - Run an informal optimization research group of about 8 members, with joint papers at GECCO 2026 and PATAT 2026 with researchers at Hefei University, China.
+        highlights:
+          - Started this group of about 8 members during my Ph.D. to work with others on scheduling and timetabling.
+          - Published joint papers at GECCO 2026 and PATAT 2026 with researchers at Hefei University, China.
       - company: Putra Graduate Association, Universiti Putra Malaysia
         position: Chief Exco of International Relations Affairs & Alumni
         start_date: 2022-07

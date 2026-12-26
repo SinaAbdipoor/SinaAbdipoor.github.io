@@ -101,10 +101,10 @@ def resume_entry(entry):
 
 
 def resume_sections(sections, resume):
-    # The CV splits work into academic and professional sections. The resume merges them.
+    # The CV splits experience into three sections. The resume merges them.
     sections = dict(sections)
     sections["Experience"] = sorted(
-        sections["Academic Positions"] + sections["Professional Experience"],
+        sections["Academic Positions"] + sections["Professional Experience"] + sections["Service and Leadership"],
         key=lambda e: str(e["start_date"]),
         reverse=True,
     )
