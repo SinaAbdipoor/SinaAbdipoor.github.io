@@ -6,18 +6,20 @@ description: Optimization for real-world problems, with methods that work well b
 nav: true
 nav_order: 1
 
-# The research map: real problems, the methods I use on them, and the goals they serve.
+# The research map: real problems, my research fields, and the goals they serve.
 problems:
   - { icon: fa-solid fa-calendar-week, name: University timetabling }
   - { icon: fa-solid fa-hospital, name: Healthcare scheduling }
   - { icon: fa-solid fa-satellite, name: Space mission planning }
   - { icon: fa-solid fa-server, name: Cloud job scheduling }
   - { icon: fa-solid fa-chart-line, name: Forecasting }
-methods:
-  - { icon: fa-solid fa-route, name: Metaheuristics and local search }
-  - { icon: fa-solid fa-code-merge, name: Hybrid algorithms }
-  - { icon: fa-solid fa-dove, name: Evolutionary and swarm methods }
-  - { icon: fa-solid fa-brain, name: Machine learning }
+# Icons for the research fields. The fields come from the CV (same as Google Scholar), a new one needs a line here.
+field_icons:
+  Operations Research: fa-solid fa-gears
+  Optimization: fa-solid fa-arrow-trend-up
+  Metaheuristics: fa-solid fa-route
+  Game Theory: fa-solid fa-chess-knight
+  Multi-Agent Systems: fa-solid fa-circle-nodes
 
 # Map pins for "Conferences and talks, by country": [longitude, latitude]. A new country in the CV needs a line here.
 countries:
@@ -28,22 +30,6 @@ countries:
   Costa Rica: [-84, 10]
   Japan: [139.7, 35.7]
 
-areas:
-  - title: Scheduling and timetabling
-    text: Real competition problems, from university timetables (ITC 2019) to hospitals (IHTC 2024).
-    viz: gantt
-  - title: Metaheuristics and hybrids
-    text: Search methods combined so each one covers the others' weak spots.
-    viz: convergence
-  - title: Optimality versus generality
-    text: Methods that hold up across many problems, not just one benchmark.
-    viz: scatter
-  - title: Machine learning
-    text: Forecasting, recommendation, and learning that makes optimization smarter.
-    viz: wave
-  - title: Game theory and multi-agent systems
-    text: Problems where many players have their own goals, like students and lecturers sharing one timetable.
-    viz: nodes
 ---
 
 {% assign cv = site.data.cv.cv.sections %}
@@ -59,8 +45,10 @@ areas:
     </div>
     <div class="rmap-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
     <div class="rmap-col">
-      <span class="lbl">Methods</span>
-      {% for n in page.methods %}<div class="rmap-node"><i class="{{ n.icon }}"></i>{{ n.name }}</div>{% endfor %}
+      <span class="lbl">Fields</span>
+      {% assign research = cv['Research Profile'] | where: 'label', 'Research' | first %}
+      {% assign fields = research.details | split: ', ' %}
+      {% for f in fields %}<div class="rmap-node"><i class="{{ page.field_icons[f] }}"></i>{{ f }}</div>{% endfor %}
       <div class="rmap-core"><i class="fa-solid fa-scale-balanced"></i>Optimality versus generality</div>
     </div>
     <div class="rmap-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
@@ -73,15 +61,6 @@ areas:
         <div class="rmap-node sdg sdg-{{ num }}"><b>{{ num }}</b>{{ g | split: ' (' | last | remove: ')' }}</div>
       {% endfor %}
     </div>
-  </div>
-  <div class="area-grid">
-    {% for a in page.areas %}
-      <article class="tile">
-        <canvas data-viz="{{ a.viz }}" aria-hidden="true"></canvas>
-        <h3>{{ a.title }}</h3>
-        <p>{{ a.text }}</p>
-      </article>
-    {% endfor %}
   </div>
 </section>
 

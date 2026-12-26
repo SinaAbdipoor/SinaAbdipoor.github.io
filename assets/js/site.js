@@ -24,65 +24,11 @@
     }),
   );
 
-  /* ---------- Drawn thumbnails: research tiles (data-viz) and projects (data-cover) ---------- */
+  /* ---------- Drawn thumbnails for projects (data-cover) ---------- */
   let seed = 7;
   const rand = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
 
   const drawings = {
-    gantt(k, w, h) {
-      seed = 7;
-      const rows = 5;
-      const rh = h / rows;
-      const colors = [ACCENT, "#3c7fd6", GOLD, "#8fb9ee", "#2a5f9e"];
-      k.font = "10px ui-monospace, Menlo, Consolas, monospace";
-      ["MON", "TUE", "WED", "THU", "FRI"].forEach((day, i) => {
-        k.fillStyle = "rgba(143,162,187,.6)";
-        k.fillText(day, 0, i * rh + rh / 2 + 3);
-        let x = 40;
-        while (x < w - 10) {
-          const len = 30 + rand() * 80;
-          if (rand() > 0.3) {
-            k.fillStyle = colors[Math.floor(rand() * 5)];
-            k.globalAlpha = 0.85;
-            k.beginPath();
-            k.roundRect(x, i * rh + 4, Math.min(len, w - x - 4), rh - 8, 4);
-            k.fill();
-            k.globalAlpha = 1;
-          }
-          x += len + 6;
-        }
-      });
-    },
-    convergence(k, w, h) {
-      k.strokeStyle = "#1c2b42";
-      k.beginPath();
-      k.moveTo(0, h - 1);
-      k.lineTo(w, h - 1);
-      k.stroke();
-      [[ACCENT, 0.9], [GOLD, 0.6]].forEach(([c, s]) => {
-        k.strokeStyle = c;
-        k.lineWidth = 2;
-        k.beginPath();
-        for (let x = 0; x <= w; x += 2) {
-          const t = x / w;
-          const y = h * (0.08 + 0.85 * Math.exp(-t * 4 * s) + 0.03 * Math.sin(t * 40) * (1 - t));
-          x ? k.lineTo(x, y) : k.moveTo(x, y);
-        }
-        k.stroke();
-      });
-    },
-    scatter(k, w, h) {
-      seed = 5;
-      for (let i = 0; i < 60; i++) {
-        const x = 10 + rand() * (w - 20);
-        const spread = rand();
-        const y = h / 2 + (spread - 0.5) * h * 0.8 * (1 - x / w);
-        k.fillStyle = spread > 0.45 && spread < 0.55 ? GOLD : "rgba(90,162,255,.6)";
-        k.beginPath();
-        k.arc(x, y, 2.5, 0, 7);
-        k.fill();
-      }
-    },
     health(k, w, h) {
       const s = 14;
       for (let x = 18; x < w - 14; x += s) {
@@ -260,8 +206,8 @@
   };
 
   const drawAll = () => {
-    document.querySelectorAll("canvas[data-viz], canvas[data-cover]").forEach((c) => {
-      const fn = drawings[c.dataset.viz || c.dataset.cover];
+    document.querySelectorAll("canvas[data-cover]").forEach((c) => {
+      const fn = drawings[c.dataset.cover];
       if (!fn) return;
       const [k, w, h] = setup(c);
       k.strokeStyle = "rgba(90,162,255,.7)";

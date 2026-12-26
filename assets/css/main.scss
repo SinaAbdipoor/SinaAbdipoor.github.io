@@ -1393,26 +1393,11 @@ ul.plain {
   font-size: 17px;
 }
 
-/* Research areas, FYP ideas */
-.area-grid,
+/* FYP ideas */
 .idea-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-  margin-bottom: 20px;
-
-  @media (max-width: 760px) {
-    grid-template-columns: 1fr;
-  }
-}
-
-// An odd last research area spans the full row
-.area-grid > :last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-}
-
-.idea-grid {
   grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
   margin: 20px 0 8px;
 
   @media (max-width: 760px) {
