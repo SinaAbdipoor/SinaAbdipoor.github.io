@@ -541,12 +541,12 @@ cv:
         date: 2021
 
     References:
-      - name: Professor Anwar P. P. Abdul Majeed
-        summary: Sunway University, [anwarm@sunway.edu.my](mailto:anwarm@sunway.edu.my)
       - name: Professor Thomas Weise
         summary: Hefei University, [tweise@hfuu.edu.cn](mailto:tweise@hfuu.edu.cn)
       - name: Assoc. Prof. Dr. Razali Yaakob
         summary: Universiti Putra Malaysia, [razaliy@upm.edu.my](mailto:razaliy@upm.edu.my)
+      - name: Professor Anwar P. P. Abdul Majeed
+        summary: Sunway University, [anwarm@sunway.edu.my](mailto:anwarm@sunway.edu.my)
       - name: Professor Salwani Abdullah
         summary: Universiti Kebangsaan Malaysia, [salwani@ukm.edu.my](mailto:salwani@ukm.edu.my)
       - name: Professor Graham Kendall
