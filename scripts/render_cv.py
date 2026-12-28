@@ -24,7 +24,7 @@ from bibtexparser.middlewares import (
 from ruamel.yaml import YAML
 
 ROOT = Path(__file__).resolve().parent.parent
-ME = "Sina Abdipoor"
+ME = "Sina\u00a0Abdipoor"
 RESUME_SECTIONS = [
     "Highlights",
     "Experience",
@@ -40,7 +40,8 @@ RESUME_SECTIONS = [
 
 def publication(entry):
     fields = {key: field.value for key, field in entry.fields_dict.items()}
-    authors = [" ".join(a.first + a.last) for a in fields["author"]]
+    # Non-breaking spaces keep each name on one line.
+    authors = ["\u00a0".join(a.first + a.last).replace(" ", "\u00a0") for a in fields["author"]]
     item = {
         "title": fields["title"],
         "authors": [f"**{a}**" if a == ME else a for a in authors],

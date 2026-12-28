@@ -568,6 +568,9 @@ resume:
   design:
     sections:
       space_between_regular_entries: 0.6em
+    entries:
+      date_and_location_width: 3.4cm
+      short_second_row: false # The full width keeps the resume at 2 pages.
     templates:
       footer: "*NAME, page PAGE_NUMBER of TOTAL_PAGES. Full CV and references available on request. More at [sinaabdipoor.github.io](https://sinaabdipoor.github.io).*"
       publication_entry:
@@ -583,8 +586,7 @@ design:
     space_between_regular_entries: 0.8em
     show_time_spans_in: []
   entries:
-    date_and_location_width: 3.4cm
-    short_second_row: false
+    date_and_location_width: 3.1cm
   templates:
     publication_entry:
       main_column: "**TITLE**\nSUMMARY\nAUTHORS\n*JOURNAL*\nURL"
