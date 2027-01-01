@@ -262,6 +262,9 @@ cv:
         date: 2023
 
     Teaching:
+      - name: Project I (MAI5074)
+        summary: Lecturer, Master in Artificial Intelligence, Sunway University
+        date: 2027-02
       - name: Algorithms for Optimization (BAI3184)
         summary: Subject Lead, Bachelor in Artificial Intelligence, Sunway University
         date: 2026-09
@@ -270,7 +273,7 @@ cv:
         date: 2026-04
       - name: Capstone Project 1 and 2 (MRP5015, MRP5025)
         summary: Subject Lead, Master in Data Science (ODL), Sunway University
-        date: 2026-03
+        date: Mar 2026, Mar 2027
       - name: Applied Machine Learning (MAI5043)
         summary: Lecturer, Master in Artificial Intelligence, Sunway University
         date: 2026-02
