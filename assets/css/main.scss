@@ -1679,6 +1679,10 @@ ul.plain {
     display: flex;
     align-items: baseline;
     gap: 0.4em;
+
+    i {
+      flex: none; // keep the trophy the same size when the title wraps
+    }
   }
 
   .award-photo,
